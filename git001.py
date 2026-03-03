@@ -1,0 +1,1 @@
+print("Projeto git001 iniciado!")
